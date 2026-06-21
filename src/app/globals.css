@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  /* Font Families */
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-sans);
+
+  /* Brand Colors */
+  --color-acai-dark: #2D081E;     /* Deep dark purple */
+  --color-acai-medium: #4C0E32;   /* Warm medium purple */
+  --color-acai-light: #7E2055;    /* Vibrant lighter purple */
+  --color-gold-sand: #E2B154;     /* Tropical gold */
+  --color-gold-light: #F7E5C4;    /* Light creamy gold */
+  --color-sand-light: #FAF7F2;    /* Soft sand background */
+  --color-sand-dark: #ECE5DA;     /* Darker organic sand shadow/border */
+  
+  /* Animating options */
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-fade-in-up: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+:root {
+  --background: #FAF7F2;
+  --foreground: #2D081E;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Utilities */
+.glass-nav {
+  background: rgba(250, 247, 242, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(45, 8, 30, 0.06);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(236, 229, 218, 0.6);
+}
+
+.glass-dark-card {
+  background: rgba(45, 8, 30, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(226, 177, 84, 0.2);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ECE5DA;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E2B154;
+}
+
